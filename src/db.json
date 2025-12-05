@@ -1,0 +1,24 @@
+{
+  "qa": [
+    {
+      "question": "what is react",
+      "answer": "React is a JavaScript library for building user interfaces.",
+      "id": 1
+    },
+    {
+      "question": "what is javascript",
+      "answer": "JavaScript is a programming language used to build web applications.",
+      "id": 2
+    },
+    {
+      "question": "what is api",
+      "answer": "An API is a way for two systems to communicate with each other.",
+      "id": 3
+    },
+    {
+      "question": "hello",
+      "answer": "Hi! How can I help you?",
+      "id": 4
+    }
+  ]
+}
